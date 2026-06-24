@@ -1,0 +1,180 @@
+body{
+    background-color: #dde0b3;
+}
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois+Shadow&display=swap');
+h1 {
+    font-family: 'Jacques Francois Shadow', serif;
+}
+.quadrado{
+    margin-top: 0px;
+    width: 100%;
+    height: 80px;
+    max-width: 100%;
+    height: 800px;
+    background-color: #ffffff;
+}
+.faxa{
+    margin-top: -100px;
+    width: 1520px;
+    height: 60px;
+    background-color: #fce3ba;
+    
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e0fbf2; /* Fundo verde água bem claro da imagem */
+}
+
+
+.navbar {
+    background-color: #fce3ba;
+    padding: 15px 50px;
+    border-bottom: 1px solid #d1b894;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #000;
+    font-size: 1.1rem;
+}
+
+
+.hero {
+    background-color: #e6f3d9; /* Cinza claro do fundo da estátua */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 100px;
+}
+
+.hero h1 {
+    font-size: 8rem;
+    color: #4a453e;
+    letter-spacing: 40px;
+    font-weight: 100;
+    -webkit-text-stroke: 1px #4a453e; 
+}
+
+.statue {
+    max-height: 450px;
+    z-index: 1;
+}
+
+
+
+.elemento {
+  margin: 20px 0px 10px 200px; 
+  font-size: 30px;
+  font-family:Georgia, 'Times New Roman', Times, serif
+}
+h4 {
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p {
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.faxa-introdução {
+    width: 100%;
+    height: 80px;
+    max-width: 100%;
+    background-color: #fffea7;
+    margin: 0 auto;
+    margin-top: -190px;
+    display: flex
+}
+.i_azul {
+    display: flex;
+    max-width: 100%;
+    width: 57%;
+    height: 1000px;
+    background-color: white;
+    margin-left: 820px;
+    margin-top: -47vh;
+}
+.faixa{
+    max-width: 100%;
+    width: 100%;
+    height: 800px;
+    background-color: #D6B585;
+    margin-top: -10px;
+}
+.im {
+  width: 300px;
+  height: 100px;
+  object-fit: cover;
+}
+.o_faxa {
+    width: 100%;
+    max-width: 100%;
+    height: 60px;
+    background-color: #fce3ba;
+}
+.imgsize {
+    width: 100%;
+}
+.faixa-n {
+    background-color: #007fb9;
+    width: 100%;
+    max-width: 100%;
+    height: 800px;
+    margin-top: 255px;
+}
+
+
+
+
+
+.container-ft {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px; 
+    margin-top: -5%;
+}
+.card-ft {
+    background-color: #ffd59d;
+    width: 30%;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    margin: 9%;
+    margin-bottom: 2%; 
+
+}
+.card-ft:hover {
+    transform: scale(1.05);
+}
+.faixa-carac {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    background-color: #f5deb8;
+    margin-top: 34vh;
+}
+.spce {
+    max-width: 100%;
+    width: 100%;
+}
